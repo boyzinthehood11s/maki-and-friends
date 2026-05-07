@@ -1,0 +1,60 @@
+:root { --blue: #3498db; --glass: rgba(255, 255, 255, 0.45); }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+
+body { background: linear-gradient(135deg, #c3eef2, #f3d5ff, #e0f7fa); height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+.main-wrapper { width: 96vw; height: 97vh; background: var(--glass); backdrop-filter: blur(40px); border-radius: 40px; border: 1px solid white; display: flex; overflow: hidden; }
+
+.sidebar { width: 270px; padding: 25px; display: flex; flex-direction: column; border-right: 1px solid rgba(255,255,255,0.4); }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; margin-bottom: 25px; }
+.m-box { background: var(--blue); color: white; padding: 5px 12px; border-radius: 10px; }
+.nav a { display: flex; align-items: center; gap: 12px; padding: 12px; text-decoration: none; color: #444; border-radius: 15px; font-weight: 600; font-size: 14px; }
+.nav a.active { background: white; color: var(--blue); }
+
+.player { margin-top: auto; background: rgba(255,255,255,0.4); padding: 12px; border-radius: 25px; border: 1px solid white; }
+.player-img { width: 100%; height: 100px; border-radius: 15px; object-fit: cover; }
+.player-controls { display: flex; justify-content: space-around; align-items: center; margin-top: 10px; }
+.play-btn { background: #000; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+
+.main-content { flex: 1; padding: 25px; display: flex; flex-direction: column; overflow-y: auto; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.search { background: white; padding: 10px 20px; border-radius: 20px; width: 50%; display: flex; align-items: center; gap: 10px; }
+.search input { border: none; outline: none; width: 100%; font-weight: 600; }
+.top-right { display: flex; align-items: center; gap: 15px; }
+.create { background: var(--blue); color: white; border: none; padding: 8px 18px; border-radius: 12px; font-weight: 800; }
+
+.profile-container { position: relative; background: white; padding: 5px 12px; border-radius: 25px; display: flex; align-items: center; gap: 8px; border: 1px solid rgba(0,0,0,0.05); }
+.user-img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.v15-badge { position: absolute; top: -5px; right: 35px; background: #FFD32A; font-size: 8px; font-weight: 900; padding: 1px 4px; border-radius: 5px; border: 2px solid white; z-index: 5; }
+
+.banner { background: linear-gradient(90deg, #A2EDF2, #FFCBDB); min-height: 200px; border-radius: 35px; padding: 40px; margin-bottom: 25px; display: flex; align-items: center; }
+.banner-txt h1 { font-size: 28px; font-weight: 800; }
+
+.content-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; flex: 1; }
+.grid-col h3 { font-size: 15px; margin-bottom: 12px; font-weight: 800; display: flex; align-items: center; justify-content: space-between; }
+
+/* Art World - 2x2 مع أزرار التفاعل */
+.art-grid-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.art-card-sm { background: rgba(255,255,255,0.5); border-radius: 15px; padding: 8px; border: 1px solid white; display: flex; flex-direction: column; }
+.art-card-sm img { width: 100%; height: 90px; border-radius: 10px; object-fit: cover; }
+.art-actions { display: flex; justify-content: space-between; margin-top: 5px; }
+.art-actions span { font-size: 8px; font-weight: 700; color: #555; display: flex; align-items: center; gap: 2px; }
+
+/* Manga World - التعديل للأفقي */
+.manga-horizontal-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 15px; }
+.manga-individual-card { background: rgba(255,255,255,0.5); border-radius: 15px; padding: 10px; border: 1px solid white; text-align: center; }
+.manga-individual-card img { width: 100%; height: 80px; border-radius: 8px; object-fit: cover; }
+.manga-individual-card span { font-weight: 700; font-size: 10px; }
+
+/* Creator Studio - حجم مضبوط (v2) */
+.studio-box-v2 { background: rgba(255,255,255,0.5); border-radius: 20px; padding: 20px; border: 1px solid white; text-align: center; margin-bottom: 15px; }
+.studio-box-v2 i { font-size: 25px; margin-bottom: 8px; color: var(--blue); }
+
+/* Society World - كبيرة وعمودية */
+.society-vertical-box { background: rgba(255,255,255,0.5); border-radius: 20px; padding: 15px; border: 1px solid white; height: calc(100% - 130px); }
+.society-post strong { display: block; color: #e74c3c; font-size: 11px; }
+.society-post p { font-size: 10px; font-weight: 600; line-height: 1.4; color: #444; }
+
+.chapter-preview-box { background: rgba(255,255,255,0.5); border-radius: 20px; padding: 10px; border: 1px solid white; }
+.chapter-preview-box img { width: 100%; height: 100px; border-radius: 15px; object-fit: cover; }
+.new-tag { background: #ff9f43; color: white; font-size: 9px; padding: 2px 6px; border-radius: 8px; margin-left: 5px; }
